@@ -1,0 +1,1 @@
+## https://github.com/Trisjan/back-to-static-site-generation/issues/2
